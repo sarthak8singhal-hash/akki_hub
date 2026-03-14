@@ -1,1 +1,2 @@
 echo "fine commit"
+echo "wrong commit"
