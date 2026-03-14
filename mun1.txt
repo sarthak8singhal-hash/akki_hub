@@ -1,3 +1,2 @@
 echo "fine commit"
-echo "wrong commit"
 echo "add another file commit"
